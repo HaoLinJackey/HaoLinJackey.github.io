@@ -80,6 +80,7 @@ Nov. 27, 2023 - Nov. 29, 2023: **4th KAUST 6G Summit**, Thuwal, Saudi Arabia
  
 Honor and Awards
 ======
+* Dec. 2026: **2026 Exemplary Reviewers** in IEEE Communications Letters.
 * June 2026: **KAUST CEMSE Dean List Recognition 2026**.
 * June 2026: **The 3rd Price** in Four Minute Thesis (4MT) Competition held on IEEE ICC 2026.
 * Nov. 2024: **Top 10** nominated contributions to the IEEE Future Networks Initiative’ award on Non-Terrestrial Networks for 6G competition (NTNYS’24).
